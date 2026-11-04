@@ -1,5 +1,5 @@
 ---
 title: Livestream
-redirect_to: https://www.youtube.com/live/cQEY9xQn9zc
+redirect_to: https://youtube.com/live/TPaVmSORF5E
 filename: live.md
 --- 
